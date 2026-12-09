@@ -1,0 +1,5 @@
+Rust is a modern programming language.
+Rust is fast, safe, and reliable.
+Rust is designed for performance and safety.
+Programming in Rust is fun.
+Rust programming is powerful.

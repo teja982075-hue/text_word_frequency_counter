@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Text File Word Frequency Counter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1> Word Frequency Counter</h1>
+            <p>Analyze text and files using Rust</p>
+        </header>
+
+
+        <!-- Input Section -->
+        <section class="card">
+
+            <h2>Enter or Upload Text</h2>
+
+            <p>
+                Type your text below OR select a text file.
+            </p>
+
+            <!-- Text Input -->
+            <textarea
+                id="textInput"
+                placeholder="Type or paste your text here..."
+            ></textarea>
+
+
+            <div class="or">
+                <span>OR</span>
+            </div>
+
+
+            <!-- File Input -->
+            <div class="file-box">
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    accept=".txt"
+                >
+
+            </div>
+
+
+            <!-- Analyze Button -->
+            <button id="analyzeBtn">
+                Analyze Text
+            </button>
+
+        </section>
+
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="icon"></div>
+                <h3>Total Words</h3>
+                <div id="totalWords">0</div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="icon"></div>
+                <h3>Unique Words</h3>
+                <div id="uniqueWords">0</div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="icon"></div>
+                <h3>Highest Frequency</h3>
+                <div id="highestFrequency">0</div>
+            </div>
+
+        </section>
+
+
+        <!-- Most Frequent Words -->
+        <section class="card">
+
+            <h2> Most Frequent Words</h2>
+
+            <div id="mostFrequent">
+                No analysis yet.
+            </div>
+
+        </section>
+
+
+        <!-- Top 10 Words -->
+        <section class="card">
+
+            <h2>Top 10 Words</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Word</th>
+                        <th>Frequency</th>
+                    </tr>
+                </thead>
+
+                <tbody id="wordTable">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- Word Search -->
+        <section class="card">
+
+            <h2>🔎 Search for a Word</h2>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="searchWord"
+                    placeholder="Enter a word..."
+                >
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+            <p id="searchResult">
+                Enter a word to search.
+            </p>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                Text File Word Frequency Counter
+            </p>
+
+            <p>
+                Built using  Rust + HTML + CSS + JavaScript
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
